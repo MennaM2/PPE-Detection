@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Dataset (raw data, don't commit)
+dataset/
+prepared_dataset/
+
+# YOLO training outputs (weights, logs, results — large binaries)
+runs/
+*.pt
+
+# Test/inference images and results
+test.jpg
+predictions/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,10 @@
+path: prepared_dataset
+
+train: images/train
+val: images/val
+
+nc: 2
+
+names:
+  0: Helmet
+  1: Vest
